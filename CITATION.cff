@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Zardix Sealed Pokémon TCG Catalog"
+version: "2026-12"
+date-released: "2026-12-14"
+authors:
+  - name: "Zardix"
+    website: "https://zardix.com"
+url: "https://zardix.com"
+license: CC-BY-4.0
+keywords: [Pokémon TCG, sealed products, catalog, booster boxes, Elite Trainer Boxes]

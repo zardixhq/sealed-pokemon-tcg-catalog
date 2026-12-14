@@ -1,0 +1,212 @@
+{
+  "name": "zardix-sealed-pokemon-tcg-catalog",
+  "title": "Zardix Sealed Pokémon TCG Catalog",
+  "version": "2026-12",
+  "created": "2026-12-14",
+  "homepage": "https://zardix.com",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Zardix",
+      "path": "https://zardix.com",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "products",
+      "path": "products.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "zardix_id",
+        "fields": [
+          {
+            "name": "zardix_id",
+            "type": "string",
+            "description": "Stable Zardix product ID"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Product name"
+          },
+          {
+            "name": "set",
+            "type": "string",
+            "description": "Set"
+          },
+          {
+            "name": "set_code",
+            "type": "string",
+            "description": "Set code"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series or era"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Product language"
+          },
+          {
+            "name": "product_type",
+            "type": "string",
+            "description": "Product type"
+          },
+          {
+            "name": "variant",
+            "type": "string",
+            "description": "Variant, empty when there is one version"
+          },
+          {
+            "name": "release_date",
+            "type": "date",
+            "description": "Release date"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "released or upcoming on the build date"
+          },
+          {
+            "name": "packs",
+            "type": "integer",
+            "description": "Booster packs in the product"
+          },
+          {
+            "name": "cards_per_pack",
+            "type": "integer",
+            "description": "Cards per booster pack"
+          },
+          {
+            "name": "units_per_case",
+            "type": "integer",
+            "description": "Units in a sealed case"
+          },
+          {
+            "name": "contents",
+            "type": "string",
+            "description": "Other contents"
+          },
+          {
+            "name": "msrp",
+            "type": "number",
+            "description": "Launch price"
+          },
+          {
+            "name": "msrp_currency",
+            "type": "string",
+            "description": "Currency of the launch price"
+          },
+          {
+            "name": "spec_confidence",
+            "type": "string",
+            "description": "high or medium"
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Space-separated source URLs"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Product page on zardix.com with current prices"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sets",
+      "path": "sets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "set",
+            "type": "string",
+            "description": "Set"
+          },
+          {
+            "name": "set_code",
+            "type": "string",
+            "description": "Set code"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series or era"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "release_date",
+            "type": "date",
+            "description": "Set release date"
+          },
+          {
+            "name": "products",
+            "type": "integer",
+            "description": "Products of the set in this catalog"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Set page on zardix.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "reprints",
+      "path": "reprints.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Event date"
+          },
+          {
+            "name": "sets",
+            "type": "string",
+            "description": "Sets affected"
+          },
+          {
+            "name": "event",
+            "type": "string",
+            "description": "What happened"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "official or reported"
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Sources, \"name: url\" separated by \" | \""
+          }
+        ]
+      }
+    }
+  ]
+}
